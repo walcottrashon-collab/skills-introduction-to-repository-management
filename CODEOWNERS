@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @walcottrashon-collab
+/src/backend/database.py      @walcottrashon-collab
+/src/backend/routers/auth.py  @walcottrashon-collab
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @walcottrashon-collab
